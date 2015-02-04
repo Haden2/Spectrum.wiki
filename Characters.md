@@ -58,7 +58,7 @@
 
 	**Audio**: Metal pipes and zombie noises.
 
-4.      **Name**: The Hospital Girl
+4. **Name**: The Hospital Girl
 
 	**Description**: When she is first found, she is balled up and crying. Once she is spotted, she starts following you as you agree to help her find her mom. She stalks slowly and doesn't die. Her cries are heard anytime she is near. She is constantly heading your direction, albeit slowly. She will be stalking your back mostly. 
 
