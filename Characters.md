@@ -18,25 +18,25 @@
 
 	**Audio**: https://www.youtube.com/watch?v=rwryFM7G3LI (excluding the scream at the end)
 
-2. 	**Name**: The Mannequin 
+2. 	**Name**: The Plastic Model 
 
-	**Description**: Looks like the other mannequins around. All other mannequins can keep staring at the player,  but this one won't look. When you look away, he will make a noise and disappear. 
+	**Description**: The model will start on the table like for a presentation. The model will sit up on the table and look at the player. The Plastic Model does not move when it is looked at. It's one exposed eye always follows the player though. As the model gets closer to the player, its jaw opens up and reaches out.
 
 	**Ability**: Once he disappears, he goes into a random spectrum and stays there. Looking at him again makes him freeze. Only moves when you are not looking at him.
 
 	**Lethal or nonlethal**: Lethal
 
-	**Calling card**: Only mannequin that doesn't stare at you right away. Makes creaking noises when moving. Doesn't make any noise when player looks at him.
+	**Calling card**: Appears on the table and then moves. Makes noises when moving. Doesn't make any noise/move when player looks at him.
 
-	**Visible spectrum**: Normal and Flashlight to begin with. Goes into a random spectrum after that. 
+	**Visible spectrum**: 
 
-	**When character reaches you**: Snaps players neck by twisting the head of the player to force him to look at him and then screams until the sound gets muffled and the screen fades to black as the player dies. Black holes for the eyes and mouth form as he screams. 
+	**When character reaches you**: Snaps players neck by twisting the head of the player to force him to look at him and then screams until the sound gets muffled and the screen fades to black as the player dies. Eye opens up on the muscle side and jaw is fully open. 
 
-	**Way to kill**: Shooting him will destroy the mannequin, but another one will take its place in a random spectrum. 
+	**Way to kill**: Shooting him causes his organs to fall out. He takes the time to grab all of his organs to put them back in. 
 
-	**Final kill**: Find the voodoo doll, turn on the fireplace, and burn the doll.
+	**Final kill**: 
 
-	**Audio**: Creaking wood. Scream is hollow.
+	**Audio**: 
 
 3.	**Name**: The Ceiling Zombie
 
@@ -177,4 +177,6 @@
 	**Final kill**: Give it the severed head of someone else that is laced with poison.
 
 	**Audio**: Stomping. 
+
+10.     **The Scientists**
 
