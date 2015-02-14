@@ -8,7 +8,7 @@
 
 	**Calling card**: Red lines or a black cloud that follows the character and shows where he has jumped to. Causes camera distortion when he approaches you. Creates a distortion in sound making sound effects sound distorted as well.
 
-	**Visible spectrum**: Thermal
+	**Visible spectrum**: Infrared
 
 	**When character reaches you**: He shows the player his face and then teleports you to a different location.
 
@@ -22,21 +22,21 @@
 
 	**Description**: The model will start on the table like for a presentation. The model will sit up on the table and look at the player. The Plastic Model does not move when it is looked at. It's one exposed eye always follows the player though. As the model gets closer to the player, its jaw opens up and reaches out.
 
-	**Ability**: Once he disappears, he goes into a random spectrum and stays there. Looking at him again makes him freeze. Only moves when you are not looking at him.
+	**Ability**: Once he disappears, after moving the first time, he can only be seen in the camera perspective. Looking at him again makes him freeze. Only moves when you are not looking at him.
 
 	**Lethal or nonlethal**: Lethal
 
 	**Calling card**: Appears on the table and then moves. Makes noises when moving. Doesn't make any noise/move when player looks at him.
 
-	**Visible spectrum**: 
+	**Visible spectrum**: Camera
 
 	**When character reaches you**: Snaps players neck by twisting the head of the player to force him to look at him and then screams until the sound gets muffled and the screen fades to black as the player dies. Eye opens up on the muscle side and jaw is fully open. 
 
 	**Way to kill**: Shooting him causes his organs to fall out. He takes the time to grab all of his organs to put them back in. 
 
-	**Final kill**: 
+	**Final kill**: Replace active organs with the plastic models that you find. 
 
-	**Audio**: 
+	**Audio**: Heartbeat and the sound of bone and muscle walking. Plastic creaking 
 
 3.	**Name**: The Ceiling Zombie
 
@@ -98,25 +98,17 @@
 
 	**Audio**: http://www.pond5.com/sound-effect/8590252/spiderwalkmove-bu01614.html
 
-6. 	**Name**: The Bat
+6. 	**Name**: The Scientists 
 
-	**Description**: Enemy is blind, hears footsteps and doors. The sonar used in the sonar vision to see him also creates noise that he can use to locate you. Rocks can be thrown to distract The Bat. It might think you are just an object if the player stands completely still. Creating noise will encourage it to come to your position though.
-
-	**Ability**: When you see it, it can see you at the same time. Very hard to see and is quick to approach sounds. Its lack of vision helps to get The Bat away from you if you have no equipment to kill it or distract it.
-
-	**Lethal or nonlethal**: Lethal
-
-	**Calling card**: High pitched clicks and pitches acting as sonar.
-
-	**Visible spectrum**: Sonar
-
-	**When character reaches you**: Very high pitched scream kills you. You cant see anything if you were in normal vision so it just looks like you are being lifted off of the ground by nothing. In sonar vision, you can see his face clearly before it does the high pitched scream to make you go blind essentially.
-
-	**Way to kill**: Shooting at it will make it retreat, but missing the shot gives The Bat your exact whereabouts. It will also come back into the room it got shot in quickly and be more observant about finding you. 
-
-	**Final kill**: Attract it to a room with an alarm and then gas the room.
-
-	**Audio**: https://www.youtube.com/watch?v=f9jd6lyGvMI
+	**Description**: 
+	**Ability**: 
+	**Lethal or nonlethal**: 
+	**Calling card**: 
+	**Visible spectrum**: Random
+	**When character reaches you**: 
+	**Way to kill**: 
+	**Final kill**: 
+	**Audio**: 
 
 7. 	**Name**: The Light Monster
 
@@ -168,7 +160,7 @@
 
 	**Calling card**: Blood trails are left by the limbs so the player can get a sense of where it is going and where it has been. When it has its limbs, it stomps hard and fast towards you. 
 
-	**Visible spectrum**: Black and White
+	**Visible spectrum**: Black and White thermal
 
 	**When character reaches you**: Decapitates you
 
@@ -178,5 +170,4 @@
 
 	**Audio**: Stomping. 
 
-10.     **The Scientists**
 
