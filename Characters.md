@@ -78,6 +78,10 @@
 
 	**Audio**: Little girl crying. Evil laugh when shot. 2 High pitched child scream overlayed and slightly altered for when she catches the player.
 
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/11003968_10152697546141592_33769745_n.jpg?oh=880bb781f17e9af87e24fbe46e1c1e55&oe=54F0349A&__gda__=1425029514_a20acb7f9c1b287776b84e8f43fbaf9b)
+
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/11006063_10152697546191592_1244580407_n.jpg?oh=f16204170a655ab92924dfe72181d661&oe=54F0182B&__gda__=1425022906_70afd30e1ac6895e7402947a55b4b08c)
+
 5. 	**Name**: The Spider
 
 	**Description**: Fast moving and on the ground. Multiple legs, and does damage when running by. 
