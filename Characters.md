@@ -98,16 +98,22 @@
 
 	**Audio**: http://www.pond5.com/sound-effect/8590252/spiderwalkmove-bu01614.html
 
-6. 	**Name**: The Scientists 
+6. 	**Name**: The Scientist. Dr. Kovic
 
-	**Description**: 
-	**Ability**: 
-	**Lethal or nonlethal**: 
-	**Calling card**: 
-	**Visible spectrum**: Random
-	**When character reaches you**: 
-	**Way to kill**: 
-	**Final kill**: 
+	**Description**: The creator of the different injections. He was a nice guy just trying to help, but after getting trapped in the building and getting tortured by the victims of his experiments, he kind of snapped and now believes he is supposed to be there. He continued his experiments after the building was locked down. The final boss. He tries to use you as an experiment before using the injections on himself. Each injection makes him go into the different spectrum associated with it and he mutates as he continues to take the injections.
+
+	**Ability**: Varies with the injection he takes. Each stage has some different element behind it. 
+
+	**Lethal or nonlethal**: Damaging and Lethal during different stages.
+
+	**Calling card**: Final boss, he will be seen normally to begin with. The injection he uses will have a distinct color to it so you can associate the color with the spectrum he is going into. 
+	Visible spectrum: All of them at the beginning. Then only the spectrum associated with the injection he takes.
+	When character reaches you: During the stages that he comes after you, it can kill you. Other times it will be just damaging. This is something I still need to go over what each stage does.
+
+	**Way to kill**: Shooting him causes him to get injured and heal with the new injection
+
+	**Final kill**: After going through all of the injections, he will start feeling really bad because of how much he has done to himself, and then the last bullet will kill him for good.
+
 	**Audio**: 
 
 7. 	**Name**: The Light Monster
